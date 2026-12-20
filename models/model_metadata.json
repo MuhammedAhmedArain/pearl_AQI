@@ -55,7 +55,7 @@
     "aqi_ewm_72h",
     "timestamp_offset"
   ],
-  "trained_at": "2026-12-19T07:30:08.059763",
+  "trained_at": "2026-12-20T07:38:39.905444",
   "config": {
     "test_size": 0.2,
     "cv_folds": 5,
